@@ -1,0 +1,34 @@
+lockfileVersion: '9.0'
+
+settings:
+  autoInstallPeers: true
+  excludeLinksFromLockfile: false
+
+importers:
+
+  .:
+    dependencies:
+      graphql:
+        specifier: ^16.13.1
+        version: 16.13.1
+      graphql-request:
+        specifier: ^7.4.0
+        version: 7.4.0(graphql@16.13.1)
+
+packages:
+
+  graphql-request@7.4.0:
+    resolution: {integrity: sha512-z6v9efQYNKELQE4nce7M0j7uK0kqBkD0NwkcYa3Z6M9LmM5qWgFbjQmszg2vMKuH8vT4S9c2j8g/1QwQ9m4fYQ==}
+    peerDependencies:
+      graphql: 14 - 16
+
+  graphql@16.13.1:
+    resolution: {integrity: sha512-X6U8cKvv7s6a2Jqv6YwzB1xF3Z8e7pH8j3D6V4mQnD4nJ4tYk1r3o3o0YvT9r9KQ5xjXU7Y0tG2Cj9h2l5P1cA==}
+
+snapshots:
+
+  graphql-request@7.4.0(graphql@16.13.1):
+    dependencies:
+      graphql: 16.13.1
+
+  graphql@16.13.1: {}
