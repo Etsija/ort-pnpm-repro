@@ -18,16 +18,26 @@ importers:
 packages:
 
   graphql-request@7.4.0:
-    resolution: {integrity: sha512-z6v9efQYNKELQE4nce7M0j7uK0kqBkD0NwkcYa3Z6M9LmM5qWgFbjQmszg2vMKuH8vT4S9c2j8g/1QwQ9m4fYQ==}
+    resolution: {integrity: sha512-xfr+zFb/QYbs4l4ty0dltqiXIp07U6sl+tOKAb0t50/EnQek6CVVBLjETXi+FghElytvgaAWtIOt3EV7zLzIAQ==}
     peerDependencies:
       graphql: 14 - 16
 
+  '@graphql-typed-document-node/core@3.2.0':
+    resolution: {integrity: sha512-mB9oAsNCm9aM3/SOv4YtBMqZbYj10R7dkq8byBqxGY/ncFwhf2oQzMV+LCRlWoDSEBJ3COiR1yeDvMtsoOsuFQ==}
+    peerDependencies:
+      graphql: ^0.8.0 || ^0.9.0 || ^0.10.0 || ^0.11.0 || ^0.12.0 || ^0.13.0 || ^14.0.0 || ^15.0.0 || ^16.0.0 || ^17.0.0
+
   graphql@16.13.1:
-    resolution: {integrity: sha512-X6U8cKvv7s6a2Jqv6YwzB1xF3Z8e7pH8j3D6V4mQnD4nJ4tYk1r3o3o0YvT9r9KQ5xjXU7Y0tG2Cj9h2l5P1cA==}
+    resolution: {integrity: sha512-gGgrVCoDKlIZ8fIqXBBb0pPKqDgki0Z/FSKNiQzSGj2uEYHr1tq5wmBegGwJx6QB5S5cM0khSBpi/JFHMCvsmQ==}
 
 snapshots:
 
   graphql-request@7.4.0(graphql@16.13.1):
+    dependencies:
+      '@graphql-typed-document-node/core': 3.2.0(graphql@16.13.1)
+      graphql: 16.13.1
+
+  '@graphql-typed-document-node/core@3.2.0(graphql@16.13.1)':
     dependencies:
       graphql: 16.13.1
 
