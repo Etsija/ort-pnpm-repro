@@ -7,7 +7,24 @@
     "ort:analyze": "docker run --rm -i -v .:/work -w /work ghcr.io/oss-review-toolkit/ort analyze -i . -o ."
   },
   "dependencies": {
+    "@expo/vector-icons": "15.1.1",
+    "@react-navigation/bottom-tabs": "7.15.5",
+    "@react-navigation/native": "7.1.33",
+    "@tanstack/react-query": "5.90.21",
+    "expo": "55.0.5",
+    "expo-constants": "55.0.7",
+    "expo-router": "5.0.4",
     "graphql": "^16.13.1",
-    "graphql-request": "^7.4.0"
+    "graphql-request": "^7.4.0",
+    "nativewind": "4.2.2",
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "react-native": "0.83.2",
+    "react-native-gesture-handler": "2.30.0",
+    "react-native-safe-area-context": "5.6.2",
+    "react-native-screens": "4.23.0",
+    "react-native-web": "0.21.2",
+    "tailwindcss": "3.4.19",
+    "zod": "4.3.6"
   }
 }
