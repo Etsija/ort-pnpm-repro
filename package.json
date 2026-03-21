@@ -3,6 +3,9 @@
   "version": "1.0.0",
   "private": true,
   "packageManager": "pnpm@10.29.3",
+  "scripts": {
+    "ort:analyze": "docker run --rm -i -v .:/work -w /work ghcr.io/oss-review-toolkit/ort analyze -i . -o ."
+  },
   "dependencies": {
     "graphql": "^16.13.1",
     "graphql-request": "^7.4.0"
