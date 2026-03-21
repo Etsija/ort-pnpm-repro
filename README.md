@@ -17,7 +17,13 @@ Files:
 Suggested ORT check:
 
 ```bash
-ort analyze -i /home/jyrki/projects/ort-pnpm-repro
+pnpm ort:analyze
+```
+
+This runs:
+
+```bash
+docker run --rm -i -v .:/work -w /work ghcr.io/oss-review-toolkit/ort analyze -i . -o .
 ```
 
 If ORT does not fail on this reduced case, the next step is to add one more peer-heavy package such as
